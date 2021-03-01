@@ -3,9 +3,9 @@
 This wiki contains:
 
 ## How to use the application
-* Installing on the Pinephone
-* Subscribing to a channel
+* [Installing on the Pinephone](https://github.com/Schmiddiii/Tubefeeder/wiki/Installation)
+* [Subscribing to a channel](https://github.com/Schmiddiii/Tubefeeder/wiki/Subscriptions)
 
 ## Common problems
-* MPV beeing slow
-* Very long opening times
+* [MPV beeing slow](https://github.com/Schmiddiii/Tubefeeder/wiki/MPV-slow)
+* [Very long opening times](https://github.com/Schmiddiii/Tubefeeder/wiki/Long-opening-times)
