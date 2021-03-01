@@ -1,6 +1,10 @@
-# Prerequisites
+# Prerequisites (on your computer)
 * [Docker](https://www.docker.com/)
 * [Cross](https://github.com/japaric/rust-cross)
+
+# Prerequisites (on your Pinephone)
+* [mpv](https://mpv.io/)
+* [youtube-dl](https://youtube-dl.org/) (will most of the time be installed with mpv)
 
 # Installation on the Pinephone
 * Clone this repository, `cd` into it
