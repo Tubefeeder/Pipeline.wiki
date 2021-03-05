@@ -1,5 +1,5 @@
 If your screen blinks, it might be the proximity sensor.
-To test this hypothesis, wave your finger across the area left of the speaker of the Pinephone.
+To test this hypothesis, wave your finger across the area left of the front speaker of the Pinephone.
 If the screen start blinking, the problem is probably the proximity sensor.
 
 To disable the screen blinking, you have to disable the sensor. 
