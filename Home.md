@@ -1,5 +1,7 @@
 # Welcome to the Tubefeeder wiki!
 
+This wiki is open for everyone to edit, so please add any information you have found to the wiki.
+
 This wiki contains:
 
 ## How to use the application
