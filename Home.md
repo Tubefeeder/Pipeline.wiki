@@ -12,6 +12,7 @@ This wiki contains:
 * [Migrating](https://github.com/Schmiddiii/Tubefeeder/wiki/Migrating)
 * [Touch-Controls for mpv](https://github.com/Schmiddiii/Tubefeeder/wiki/Touch-Controls-for-mpv)
 * [Problems with screen blinking](https://github.com/Schmiddiii/Tubefeeder/wiki/Fix-screen-blinking)
+* [Tested Distributions](https://github.com/Schmiddiii/Tubefeeder/wiki/Tested-on)
 
 ## Common problems
 * [MPV beeing slow](https://github.com/Schmiddiii/Tubefeeder/wiki/MPV-slow)
