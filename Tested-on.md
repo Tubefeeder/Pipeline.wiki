@@ -6,3 +6,5 @@ Do not put in install instructions already mentioned in this wikis [installation
 * Manjaro
     * Phosh
         * Beta 5
+    * Plasma
+        * Beta 2: `libhandy` must be installed manually: `sudo pacman -S libhandy`
