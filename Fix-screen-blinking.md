@@ -9,3 +9,6 @@ To disable the sensor, follow the instructions in the [comment of this reddit po
 * Edit `/etc/modprobe.d/proximity.conf` with sudo
 * Type in `blacklist stk3310`
 * Reboot the phone.
+
+If this does not work for your OS, try running `sudo systemctl disable iio-sensor-proxy` and restarting.
+This will also disable the accelerometer.
