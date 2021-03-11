@@ -8,6 +8,9 @@ Do not put in install instructions already mentioned in this wikis [installation
         * Beta 5
     * Plasma
         * Beta 2: `libhandy` must be installed manually: `sudo pacman -S libhandy`
+* Arch Linux Arm
+    * Phosh
+        * 2021/02/14
 
 # Currently not working on:
 
