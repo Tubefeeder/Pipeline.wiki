@@ -1,25 +1,37 @@
-# Prerequisites (on your computer)
+# Prerequisites (on your Pinephone)
+* [mpv](https://mpv.io/)
+* [youtube-dl](https://youtube-dl.org/) (will often be installed with mpv)
+
+# Getting the binary
+## Downloading the binary
+Note: This method of installation is recommended, if you don't care about the newest features.
+
+* Download the newest binary in the `Releases` tab of Github
+* Download `tubefeeder.desktop` and `tools/install.sh`, put these in the same folder as the downloaded binary
+* Jump to the section `Automated installation`
+
+## Compiling the binary
+Note: This method of installation is recommended, if you want the newest features and have experience in compiling.
+
+### Prerequisites (on your computer)
 * [Docker](https://www.docker.com/)
 * [Cross](https://github.com/japaric/rust-cross)
 
-# Prerequisites (on your Pinephone)
-* [mpv](https://mpv.io/)
-* [youtube-dl](https://youtube-dl.org/) (will most of the time be installed with mpv)
-
-# Installation on the Pinephone
-## Compilation
+### Compilation
 * Clone this repository, `cd` into it
 * Run `docker build -t tubefeeder docker/` (this may take a long time)
 * Run `cross build --target=aarch64-unknown-linux-gnu` (this may also take a long time)
 
-## Installing on the Pinephone (automated way)
+
+# Installation on the Pinephone
+## Automated installation
 * Enable [ssh](https://www.ssh.com/ssh/) on the Pinephone, usually by running `sudo systemctl start sshd`
 * Run `chmod +x ./tools/install.sh`
 * Run `./tools/install.sh {user} {ip}`, replace `{user}` with the user on the Pinephone (e.g. `manjaro`) and `{ip}` with the ip address of the device (usually starting with `192.168.` 
 
-## Installing on the Pinephone (manual way)
+## Manual installation
 * Enable [ssh](https://www.ssh.com/ssh/) on the Pinephone, usually by running `sudo systemctl start sshd`
-* Copy the compiled binary to the Pinephone (e.g. `scp target/aarch64-unknown-linux-gnu/debug/tubefeeder {user}@192.168.123.456:~/.local/bin`, replace `{user}@192.168.123.456` with the user and ip of your device)
+* Copy the compiled binary to the Pinephone (e.g. `scp target/aarch64-unknown-linux-gnu/debug/tubefeeder {user}@{ip}:~/.local/bin/tubefeeder`, replace `{user}@{ip}` with the user and ip of your device, create any directories if any errors happen)
 * Optional but highly encouraged:
     * Change `{user}` in the `tubefeeder.desktop` file to the user of your pinephone 
-    * Copy the .desktop file (e.g. `scp tubefeeder.desktop {user}@192.168.123.456:~/.local/share/applications`)
+    * Copy the .desktop file (e.g. `scp tubefeeder.desktop {user}@{ip}:~/.local/share/applications`)
