@@ -7,6 +7,7 @@ This wiki contains:
 ## How to use the application
 * [Installing on the Pinephone](https://github.com/Schmiddiii/Tubefeeder/wiki/Installation)
 * [Subscribing to a channel](https://github.com/Schmiddiii/Tubefeeder/wiki/Subscriptions)
+* [Creating filters](https://github.com/Schmiddiii/Tubefeeder/wiki/Filters)
 
 ## Etc
 * [Migrating](https://github.com/Schmiddiii/Tubefeeder/wiki/Migrating)
