@@ -1,8 +1,13 @@
 # The normal way
 
 Just go to the subscriptions tab, click the `+`-icon and type in the desired channel name and click the confirm-button.
-Note that the channel name does not have to match the shown name on the channels page.
-Note that this may also not work for channels having special characters in their name.
+The channel name does not have to equal the shown name on the channel page. 
+To get your desired channel name, go to the persons youtube page and click `Home`.
+Now look at the URL you are currently on. 
+It should look like `https://www.youtube.com/c/{}/featured`, with `{}` beeing the desired channel name.
+
+You can also put a channel ID into the input box.
+For more information about the channel ID, read the next headline.
 
 # Old way (usefull for mass subscription)
 
