@@ -2,9 +2,16 @@
 * [mpv](https://mpv.io/)
 * [youtube-dl](https://youtube-dl.org/) (will often be installed with mpv)
 
-# Getting the binary
+# Installation with AppImage
+Note: This method can be significantly slower to open on the Pinephone.
+It is recommended for testing the application.
+
+Download the AppImage from the [releases](https://github.com/Schmiddiii/Tubefeeder/releases) tab to your Pinephone.
+I recommend the usage of [appimaged](https://github.com/probonopd/go-appimage) to integrate the application to your 
+environment.
+
+# Alternative: Getting the binary
 ## Downloading the binary
-Note: This method of installation is recommended, if you don't care about the newest features.
 
 * Download the newest binary in the `Releases` tab of Github
 * Download `tubefeeder.desktop` and `tools/install.sh`, put these in the same folder as the downloaded binary
