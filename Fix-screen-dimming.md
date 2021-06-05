@@ -16,4 +16,4 @@ To disable the sensor, follow the instructions in the [comment of this reddit po
 * Reboot the phone.
 
 # Working for Arch
-Type ´/usr/lib/udev/rules.d/10-proximity.rules` into the terminal and reboot the phone.
+Remove the file `/usr/lib/udev/rules.d/10-proximity.rules` from the Pinephone and reboot the phone.
