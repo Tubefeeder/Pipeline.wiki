@@ -26,7 +26,7 @@ These instructions are for native building on device.
 
 Install dependencies:
 ```bash
-sudo apk add git cargo glib glib-dev cairo-dev pango-dev atk-dev gdk-pixbuf-dev gtk+3.0-dev libhandy1-dev
+sudo apk add git cargo glib glib-dev cairo-dev pango-dev atk-dev gdk-pixbuf-dev gtk+3.0-dev libhandy1-dev mpv youtube-dl
 ```
 
 Clone the repo and build:
