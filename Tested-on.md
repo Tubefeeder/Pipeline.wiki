@@ -18,7 +18,7 @@ Do not put in install instructions already mentioned in this wikis [installation
 ## PostmarketOS / Alpine
 
 * Phosh
-    * 2021/06/07 (OnEPlus 6)
+    * 2021/06/07 (OnePlus 6)
 
 ### Build instructions
 
