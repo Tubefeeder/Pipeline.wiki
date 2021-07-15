@@ -7,4 +7,4 @@
 - Github release
 - Update flathub `cargo-sources.json`
 - Update flathub `de.schmidhuberj.tubefeeder.json` module tubefeeder with released tar.gz and sha256
-- Validate flatapak
+- Validate flatpak
