@@ -18,3 +18,7 @@ This wiki contains:
 * [Problems with screen dimming](https://github.com/Schmiddiii/Tubefeeder/wiki/Fix-screen-dimming)
 * [MPV beeing slow](https://github.com/Schmiddiii/Tubefeeder/wiki/MPV-slow)
 * [Very long opening times](https://github.com/Schmiddiii/Tubefeeder/wiki/Long-opening-times)
+
+# Contributing
+
+By contributing to this wiki, you confirm that this is either your work or was released under the terms of GNU FDL 1.3, CC-BY-SA-4.0, any later versions or any with these licenses compatible license. Also you agree to release it here under the terms GNU FDL 1.3 or later and CC-BY-SA-4.0 or later.
