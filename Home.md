@@ -2,6 +2,9 @@
 
 <!-- This wiki is open for everyone to edit, so please add any information you have found to the wiki. -->
 
+This wiki was once editable by everyone. Because of licensing reasons, it is temporarily restricted to collaborators only.
+If you have some time and want to contribute to this wiki, please contact me on the Tubefeeder Matrix room or on Github Discussions.
+
 This wiki contains:
 
 ## How to use the application
