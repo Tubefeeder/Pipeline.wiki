@@ -1,7 +1,9 @@
-This page is free to edit by everyone, so please add your distribution to the list if you got Tubefeeder working.
+<!-- This page is free to edit by everyone, so please add your distribution to the list if you got Tubefeeder working.
 
 You may also add some instructions if installing was not trivial (e.g. installation of other packages).
-Do not put in install instructions already mentioned in this wikis [installation page](https://github.com/Schmiddiii/Tubefeeder/wiki/Installation). 
+Do not put in install instructions already mentioned in this wikis [installation page](https://github.com/Schmiddiii/Tubefeeder/wiki/Installation). -->
+
+Even if your distribution is not listed right here, it might still work.
 
 ## Manjaro
 
