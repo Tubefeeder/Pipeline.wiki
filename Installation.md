@@ -1,12 +1,14 @@
 # Prerequisites (on your Pinephone)
-* [mpv](https://mpv.io/)
+* [mpv](https://mpv.io/) (or any other video player if you follow [this](https://github.com/Schmiddiii/Tubefeeder/wiki/Using-a-different-player)
 * [youtube-dl](https://youtube-dl.org/) (will often be installed with mpv)
 
-# Installation with AppImage
-Note: This method can be significantly slower to open on the Pinephone.
-It is recommended for testing the application.
+# Installation with AppImage of Flatpak
 
-Download the AppImage from the [releases](https://github.com/Schmiddiii/Tubefeeder/releases) tab to your Pinephone.
+This is the recommended way of installing the application.
+
+The installation of flatpak is the easiest, you can find the application on [flathub](https://flathub.org/apps/details/de.schmidhuberj.tubefeeder). Follow the instructions over there.
+
+To use the AppImage, just download it from the [releases](https://github.com/Schmiddiii/Tubefeeder/releases) tab to your Pinephone.
 I recommend the usage of [appimaged](https://github.com/probonopd/go-appimage) to integrate the application to your 
 environment.
 
@@ -22,7 +24,7 @@ Note: This method of installation is recommended, if you want the newest feature
 
 ### Prerequisites (on your computer)
 * [Docker](https://www.docker.com/)
-* [Cross](https://github.com/japaric/rust-cross)
+* [Cross](https://github.com/rust-embedded/cross)
 
 ### Compilation
 * Clone this repository, `cd` into it
