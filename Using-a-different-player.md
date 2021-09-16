@@ -1,8 +1,9 @@
 ### Note
 
 This is currently only possible in the [refactoring](https://github.com/Schmiddiii/Tubefeeder/pull/32) branch of the application.
-The default player is mpv.
+This will also not work on the flatpak version as it does not have access to other software running on your machine.
 
+The default player is mpv.
 
 ### Change default player
 
