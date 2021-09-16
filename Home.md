@@ -11,6 +11,7 @@ This wiki contains:
 * [Installing on the Pinephone](https://github.com/Schmiddiii/Tubefeeder/wiki/Installation)
 * [Subscribing to a channel](https://github.com/Schmiddiii/Tubefeeder/wiki/Subscriptions)
 * [Creating filters](https://github.com/Schmiddiii/Tubefeeder/wiki/Filters)
+* [Using a different video player](https://github.com/Schmiddiii/Tubefeeder/wiki/Using-a-different-player)
 
 ## Etc
 * [Migrating](https://github.com/Schmiddiii/Tubefeeder/wiki/Migrating)
