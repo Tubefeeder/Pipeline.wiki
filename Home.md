@@ -1,3 +1,6 @@
+This wiki will soon be moved to a new repository. It is currently accessible at https://tubefeeder.github.io/wiki/.
+
+
 # Welcome to the Tubefeeder wiki!
 
 <!-- This wiki is open for everyone to edit, so please add any information you have found to the wiki. -->
