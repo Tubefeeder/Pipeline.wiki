@@ -1,1 +1,1 @@
-This wiki will moved to http://www.tubefeeder.de/wiki/
+This wiki moved to http://www.tubefeeder.de/wiki/
